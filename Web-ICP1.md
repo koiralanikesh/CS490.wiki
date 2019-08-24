@@ -7,7 +7,7 @@
 - I created a repository named CS490 and cloned it to my local desktop.
 - I created a source and a document folder inside my repository.
 - The documentation folder contained screenshots of the repository that I created.
-![](https://github.com/koiralanikesh/CS490/blob/master/Documentation/Before.png)
+![](https://github.com/koiralanikesh/CS490/blob/master/Documentation/Before.jpg)
 - Then, I created an html file named 'index.html' using webstorm IDE and saved it in my source folder.
 - I committed all the changes to my remote folder and syncronized them.
 - My final repository has a source, documentation and a readme file.
