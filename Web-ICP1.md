@@ -6,7 +6,8 @@
 - We worked in a group of three to complete our individual repository.
 - I created a repository named CS490 and cloned it to my local desktop.
 - I created a source and a document folder inside my repository.
-- The documentation folder contained the screenshot of the repository that I created.
+- The documentation folder contained screenshots of the repository that I created.
+![](https://github.com/koiralanikesh/CS490/blob/master/Documentation/Before.png)
 - Then, I created an html file named 'index.html' using webstorm IDE and saved it in my source folder.
 - I committed all the changes to my remote folder and syncronized them.
 - My final repository has a source, documentation and a readme file.
