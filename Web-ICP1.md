@@ -1,6 +1,8 @@
-Welcome to the CS490 wiki!
+# Welcome to the CS490 wiki!
 
 - This is the first in-class project of Nikesh Koirala for CS490 Web/Mobile Application class in github.
+- It was in lieu of the class requirement of CS490 class
+[requirements.](https://docs.google.com/spreadsheets/d/1KZx4TbMLeN5og03puJM4E9_mdIxNQl32rwwg6MUmeb0/edit#gid=0)
 - We worked in a group of three to complete our individual repository.
 - I created a repository named CS490 and cloned it to my local desktop.
 - I created a source and a document folder inside my repository.
