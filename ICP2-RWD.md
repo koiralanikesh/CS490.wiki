@@ -1,0 +1,4 @@
+- In responsive web development, we worked on creating a responsive web page.
+- On the top, my picture was aligned to the left whereas my name and designation to the left.
+- A stock image of 1450*540 was then used.
+- Four more pictures were aligned next to each other.
