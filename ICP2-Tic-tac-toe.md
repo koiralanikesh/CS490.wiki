@@ -1,0 +1,4 @@
+- In this assignment, Javascript was used to create a responsive webpage.
+- At first, HTML document was scripted with all the displaying necessity.
+- Then, CSS was used to style the HTML page.
+- Then, javascript was used to determine the function and characteristics of the program.
