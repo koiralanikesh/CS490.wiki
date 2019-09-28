@@ -1,0 +1,7 @@
+- In angular project, we worked on creating a calculator app using angular.
+- The first step was to install nodejs and install angular on the system.
+- Then we used the source code to update the TS file
+- We created a function to check the user input and process the input
+- A function to clear all the data once AC was pressed was put in place.
+- In the html page, basic layout of the calculator was written.
+- The CSS file contained the layout and styling of the calculator.
