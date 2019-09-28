@@ -1,0 +1,8 @@
+- In this ICP, we created a to-do list using angular.
+- In the HTML portion, classes are defined relating to different functions.
+- The TS file saves the user input in an organised list.
+- The user has the option to mark the work as complete or delete the task.
+- In here, three functions are used to do distinct tasks.
+- First function stores the user data.
+- The second one marks the work as complete or reopens the work.
+- The last function uses splice to delete the list if the user wishes to delete any task.
