@@ -1,0 +1,8 @@
+- In this ICP, we created a nearby restaurant list using angular.
+- The first step was to get client ID and Client Key from foursquare and edamam.
+- I registered on both of them and obtained the client ID and key.
+- Then, I used the given set of codes and created a for-loop to obtain the data.
+- I obtained and saved the name, url and image from the edamam to look for the recipe.
+- I obtained name and formatted address from the foursquare to look for nearby restaurants.
+- Then I created an alert message on home page, incase any body subscribes.
+- I created a contact list and gave the link to facebook, twitter and gmail for the users.
